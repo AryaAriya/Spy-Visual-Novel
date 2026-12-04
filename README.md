@@ -21,9 +21,5 @@ But…here comes your accidental sidekick: your snarky and wise-cracking 16-year
 
 And now you have to save the world from a satellite device that would knock out the world’s entire communication systems - this time it’s your arch-nemesis S.C.Y.T.H.E. (Society of Crime, Yielding, Terrorism, Harm, and Extortion) - while running from their elite henchmen/strike force/other agents, keeping her safe, out of trouble, and keeping everything secret from Frank, another cousin - Helena’s been in kinship care since she was 11 and under Frank’s guardianship - when he comes home from his shift at the hospital (he’s a vascular surgeon) and realizes that she’s way past her 10:30 pm curfew and starts worrying. Yep, just another Thursday.
 
-## Moodboard
-
-## Some Development Pictures
-
 ## Link to visual novel!
-
+https://aryaariya.github.io/Spy-Visual-Novel/
