@@ -3,6 +3,7 @@ const goodEnding = [
     speaker: "DUSTIN",
     text: "And that’s that.",
     dustinSprite: "neutral",
+    helenaSprite: "happy",
     background: "skyline",
     location: "Hidden floor of 110th floor of Sears Tower",
     time: "09:55 PM",
