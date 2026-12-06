@@ -23,3 +23,5 @@ And now you have to save the world from a satellite device that would knock out 
 
 ## Link to visual novel!
 https://aryaariya.github.io/Spy-Visual-Novel/
+
+Notice: It does take some time to load. Please be patient.
