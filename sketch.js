@@ -734,6 +734,26 @@ function keyPressed() {
     return;
   }
 
+  //Dev keys
+  if(key === "1"){
+    menuOverlay = "none";
+    setupSpotDifference();
+    gameState = "SPOT_DIFFERENCE";
+    return;
+  }
+
+  if(key === "2"){
+    menuOverlay = "none";
+    startSecurityCode();
+    return;
+  }
+
+  if(key === "3"){
+    menuOverlay = "none";
+    startWireMiniGame();
+    return;
+  }
+
   if (key === " " && gameState === "DIALOGUE" && menuOverlay == "none"){
     advanceDialogue();
   }
