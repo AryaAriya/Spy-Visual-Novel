@@ -736,21 +736,27 @@ function keyPressed() {
 
   //Dev keys
   if(key === "1"){
+    userStartAudio();
     menuOverlay = "none";
+    playMusic("diffMusic");
     setupSpotDifference();
     gameState = "SPOT_DIFFERENCE";
     return;
   }
 
   if(key === "2"){
+    userStartAudio();
     menuOverlay = "none";
+    playMusic("keyMusic");
     startSecurityCode();
     return;
   }
 
   if(key === "3"){
+    userStartAudio();
     menuOverlay = "none";
-    startWireMiniGame();
+    playMusic("satMusic");
+    startWireMinigame();
     return;
   }
 
