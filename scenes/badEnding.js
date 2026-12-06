@@ -2,6 +2,7 @@ const badEnding = [
     {
     speaker: "DUSTIN",
     text: "There.",
+    dustinSprite: "neutral",
     background: "skyline",
     location: "Hidden floor of 110th floor of Sears",
     time: "11:17 PM",
