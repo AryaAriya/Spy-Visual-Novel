@@ -3,6 +3,7 @@ const badEnding = [
     speaker: "DUSTIN",
     text: "There.",
     dustinSprite: "neutral",
+    helenaSprite: "neutral",
     background: "skyline",
     location: "Hidden floor of 110th floor of Sears",
     time: "11:17 PM",
@@ -12,7 +13,8 @@ const badEnding = [
 {
     speaker: "HELENA",
     text: "Did we do it?",
-    helenaSprite: "thinking"
+    helenaSprite: "thinking",
+    dustinSprite: "neutral"
 },
 {
     speaker: "DUSTIN",
