@@ -10,7 +10,7 @@ const scene5 = [
 },
 {
     speaker: "HELENA",
-    text: "It was only 15 minutes long",
+    text: "It was only 15 minutes long.",
     helenaSprite: "smug"
 },
 {
