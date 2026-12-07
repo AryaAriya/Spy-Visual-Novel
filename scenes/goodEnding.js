@@ -173,7 +173,7 @@ const goodEnding = [
 {
     speaker: "HELENA",
     text: "Home sweet home.",
-    spriteHelena: "happy",
+    helenaSprite: "happy",
     background: "livingroomNoTV",
     location: "Dr. Frank Sovka's House, Archer Heights",
     time: "10:29 PM"
