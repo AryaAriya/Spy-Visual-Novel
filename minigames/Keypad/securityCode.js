@@ -100,7 +100,7 @@ function drawDisplay() {
 
   drawScrews(760, 75);
   drawScrews(1170, 75);
-  drawScrews(776, 626);
+  drawScrews(776, 620);
 
   push();
   noStroke();
@@ -260,7 +260,6 @@ function drawHiddenScrew(){
 function handleSecurityCodeInput(key) {
   if (isnowUnlocked) return;
   playSFX("keySound");
-  // CLEAR BUTTON
   if (key === "CLR") {
     enteredCode = "";
     statusMessage = secretMode
@@ -269,7 +268,6 @@ function handleSecurityCodeInput(key) {
     return;
   }
 
-  // ENTER BUTTON
   if (key === "ENT") {
     if (!secretMode) {
 
@@ -313,7 +311,6 @@ function handleSecurityCodeInput(key) {
     return; 
   }
 
-  // NUMBER BUTTONS
   if (enteredCode.length < 4) {
     enteredCode += key;
   }
