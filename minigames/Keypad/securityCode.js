@@ -100,7 +100,7 @@ function drawDisplay() {
 
   drawScrews(760, 75);
   drawScrews(1170, 75);
-  drawScrews(776, 627);
+  drawScrews(776, 626);
 
   push();
   noStroke();
