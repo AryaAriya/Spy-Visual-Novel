@@ -100,7 +100,7 @@ function drawDisplay() {
 
   drawScrews(760, 75);
   drawScrews(1170, 75);
-  drawScrews(776, 628);
+  drawScrews(776, 627);
 
   push();
   noStroke();
@@ -410,7 +410,7 @@ function drawClues(){
      textStyle(uiFontBold);
      text("CLUE #3", 60, 294);
      textStyle(uiFont);
-     text("Dr. No", 60, 326);
+     text("Dr. No.", 60, 326);
   } 
   if(clueLevel >= 4){
      stroke("#A94438");
@@ -430,6 +430,6 @@ function drawClues(){
     textStyle(uiFont);
     text("The code is correct, so why isn't it working?", 60, 452);
     text("Hey, wait a minute...", 60, 488);
-    text("There's something about the lower-right corner of the keypad.", 60, 522);
+    text("There's something about the keypad's lower-right corner.", 60, 522);
   }
 }
