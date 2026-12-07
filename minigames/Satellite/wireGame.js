@@ -407,14 +407,14 @@ function drawDialogue(){
 
   if (wireState === "playing") {
     if (message !== "" && millis() < messageUntil) {
-      drawWrappedText(message, 100, 625, 1100, 22);
+      drawWrappedText(message, 95, 625, 1100, 22);
     } else if (clueIndex < targets.length) {
-      drawWrappedText(targets[clueIndex].clue, 100, 625, 1100, 22);
+      drawWrappedText(targets[clueIndex].clue, 95, 625, 1100, 22);
     } else {
-      text("That's all of them!", 100, 625);
+      text("That's all of them!", 95, 625);
     }
   } else {
-    text("...", 100, 625);
+    text("...", 95, 625);
   }
 }
 
